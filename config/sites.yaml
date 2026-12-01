@@ -1,0 +1,19 @@
+# Site registry. Verify each URL once in your own browser before first use;
+# sites change their login pages from time to time.
+sites:
+  naukri:
+    base_url: https://www.naukri.com
+    login_url: https://www.naukri.com/nlogin/login
+  foundit:
+    base_url: https://www.foundit.in
+    login_url: https://www.foundit.in/seeker/login
+  hirist:
+    base_url: https://www.hirist.tech
+    login_url: https://www.hirist.tech
+  indeed:
+    base_url: https://in.indeed.com
+    login_url: https://secure.indeed.com/auth
+  accio:
+    # TODO: confirm the exact URLs for accio before first use
+    base_url: https://www.acciojob.com
+    login_url: https://www.acciojob.com
